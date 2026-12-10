@@ -253,7 +253,7 @@ int main() {
     cout << "Data zilei urmatoare este: " << zi << "." << luna << "." << an << endl;
     return 0;
 }
-*/
+
 
 // 7. Fie a, b, c, d numere întregi citite de la tastatură. Să se elaboreze un program care
 // să calculeze suma primelor două dacă c<d, produsul lor dacă c>d și suma
@@ -280,3 +280,31 @@ int main() {
     return 0;
 }
 */
+
+// 8. Să se elaboreze un program care să citească un număr X natural din exact 3 cifre și
+// să determine:
+// - dacă suma cifrelor numărului X reprezintă un număr din exact 2 cifre;
+// - dacă produsul cifrelor numărului X reprezintă un număr din exact 3 cifre;
+// - dacă produsul cifrelor numărului X este mai mare decât însuși numărul X;
+// - dacă suma cifrelor numărului X este divizibilă cu numărul Y.
+// NU ESTE GATA
+
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    unsigned int x, figure1, figure2, figure3;
+    cout << "Introduceti un numar natural din 3 cifre: " << endl;
+    cin >> x;
+    if (x>999 || x<100) {
+        cout << "Numarul este mai mic sau mai mare de 3 cifre." << endl;
+        return 1;
+    }
+    figure1 = x / 100;
+    figure2 = x / 10 - figure1 * 10;
+    figure3 = x - (x / 10 * 10);
+    cout << "Numarul primit: " << figure1 << figure2 << figure3 << endl;
+    if
+    return 0;
+}
